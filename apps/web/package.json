@@ -1,0 +1,43 @@
+{
+  "name": "@loi-claire/web",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint . --max-warnings 0",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:e2e": "playwright test --trace off",
+    "test:demo": "playwright test --config playwright.demo.config.ts --trace off",
+    "test:interactive": "playwright test --config playwright.interactive.config.ts --trace off"
+  },
+  "dependencies": {
+    "@loi-claire/auth": "workspace:*",
+    "@loi-claire/config": "workspace:*",
+    "@loi-claire/db": "workspace:*",
+    "@loi-claire/editorial": "workspace:*",
+    "@loi-claire/lawgan": "workspace:*",
+    "@loi-claire/ops": "workspace:*",
+    "@loi-claire/search": "workspace:*",
+    "@loi-claire/ui": "workspace:*",
+    "next": "16.5.1",
+    "qrcode": "1.5.4",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "server-only": "0.0.1"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "@loi-claire/config": "workspace:*",
+    "@playwright/test": "1.63.0",
+    "@types/qrcode": "1.5.6",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.2.3",
+    "eslint": "9.39.5",
+    "eslint-config-next": "16.5.1",
+    "vitest": "5.1.2"
+  }
+}

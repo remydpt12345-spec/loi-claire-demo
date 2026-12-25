@@ -1,0 +1,22 @@
+{
+  "name": "@loi-claire/demo-interactive",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node src/start.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "next": "16.5.1",
+    "postgres": "3.4.10",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@loi-claire/config": "workspace:*",
+    "esbuild": "0.28.2",
+    "vitest": "5.1.2"
+  }
+}

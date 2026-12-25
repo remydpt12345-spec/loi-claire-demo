@@ -1,0 +1,28 @@
+{
+  "name": "@loi-claire/auth",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./demo-accounts": "./src/demo-accounts.ts"
+  },
+  "scripts": {
+    "bootstrap-admin": "tsx src/cli.ts bootstrap-admin",
+    "purge": "tsx src/cli.ts purge",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@loi-claire/config": "workspace:*",
+    "@loi-claire/db": "workspace:*",
+    "better-auth": "1.7.30",
+    "drizzle-orm": "0.45.4",
+    "nodemailer": "11.1.0"
+  },
+  "devDependencies": {
+    "vitest": "5.1.2",
+    "smtp-server": "3.23.1",
+    "tsx": "4.23.15"
+  }
+}

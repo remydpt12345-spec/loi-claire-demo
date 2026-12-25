@@ -1,0 +1,13 @@
+**/node_modules
+**/.next
+**/.env*
+**/test-results
+**/playwright-report
+**/*.tsbuildinfo
+apps/demo-statique
+apps/web/apercu
+docs
+livraison
+backups
+infra
+.git

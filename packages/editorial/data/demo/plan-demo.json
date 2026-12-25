@@ -1,0 +1,335 @@
+{
+ "country": "BE",
+ "updatedOn": "2026-12-25",
+ "notice": "Plan de travail FICTIF, écrit pour la démonstration.",
+ "subjects": [
+  {
+   "slug": "demo-lawgan-garantie-locative-wallonie",
+   "title": "[FICTIF] Garantie locative non rendue (Wallonie)",
+   "category": "logement",
+   "origin": "proposal",
+   "priority": 1,
+   "priorityStatus": "fictive",
+   "jurisdictions": [
+    "BE-WAL"
+   ],
+   "levels": [
+    "fictif"
+   ],
+   "languages": [
+    "fr",
+    "nl",
+    "en"
+   ],
+   "documentedReferences": [],
+   "sourcesToFind": [
+    "Texte officiel fictif de démonstration"
+   ],
+   "dossier": {
+    "legalProblem": "Une personne imaginaire rencontre cette difficulté : garantie locative non rendue (Wallonie).",
+    "questions": [
+     "Que prévoit la règle fictive ?",
+     "Quel est le délai de démonstration ?",
+     "Vers quel organisme imaginaire se tourner ?"
+    ],
+    "jurisdictionNote": "Territoire choisi pour l'exemple.",
+    "searchIn": [
+     "Registre fictif de démonstration"
+    ],
+    "expertise": [
+     "Aucune : exemple fictif"
+    ],
+    "uncertainties": [
+     "Tout est inventé : rien n'est à vérifier dans la réalité"
+    ]
+   }
+  },
+  {
+   "slug": "demo-colocation-depart",
+   "title": "[FICTIF] Quitter une colocation",
+   "category": "logement",
+   "origin": "proposal",
+   "priority": 1,
+   "priorityStatus": "fictive",
+   "jurisdictions": [
+    "BE-FED"
+   ],
+   "levels": [
+    "fictif"
+   ],
+   "languages": [
+    "fr",
+    "nl",
+    "en"
+   ],
+   "documentedReferences": [],
+   "sourcesToFind": [
+    "Texte officiel fictif de démonstration"
+   ],
+   "dossier": {
+    "legalProblem": "Une personne imaginaire rencontre cette difficulté : quitter une colocation.",
+    "questions": [
+     "Que prévoit la règle fictive ?",
+     "Quel est le délai de démonstration ?",
+     "Vers quel organisme imaginaire se tourner ?"
+    ],
+    "jurisdictionNote": "Territoire choisi pour l'exemple.",
+    "searchIn": [
+     "Registre fictif de démonstration"
+    ],
+    "expertise": [
+     "Aucune : exemple fictif"
+    ],
+    "uncertainties": [
+     "Tout est inventé : rien n'est à vérifier dans la réalité"
+    ]
+   }
+  },
+  {
+   "slug": "demo-achat-en-ligne",
+   "title": "[FICTIF] Colis jamais livré après un achat en ligne",
+   "category": "consommation",
+   "origin": "proposal",
+   "priority": 1,
+   "priorityStatus": "fictive",
+   "jurisdictions": [
+    "BE-FED"
+   ],
+   "levels": [
+    "fictif"
+   ],
+   "languages": [
+    "fr",
+    "nl",
+    "en"
+   ],
+   "documentedReferences": [],
+   "sourcesToFind": [
+    "Texte officiel fictif de démonstration"
+   ],
+   "dossier": {
+    "legalProblem": "Une personne imaginaire rencontre cette difficulté : colis jamais livré après un achat en ligne.",
+    "questions": [
+     "Que prévoit la règle fictive ?",
+     "Quel est le délai de démonstration ?",
+     "Vers quel organisme imaginaire se tourner ?"
+    ],
+    "jurisdictionNote": "Territoire choisi pour l'exemple.",
+    "searchIn": [
+     "Registre fictif de démonstration"
+    ],
+    "expertise": [
+     "Aucune : exemple fictif"
+    ],
+    "uncertainties": [
+     "Tout est inventé : rien n'est à vérifier dans la réalité"
+    ]
+   }
+  },
+  {
+   "slug": "demo-publique-facture-contestee",
+   "title": "[FICTIF] Contester une facture que l'on estime fausse",
+   "category": "dettes",
+   "origin": "proposal",
+   "priority": 2,
+   "priorityStatus": "fictive",
+   "jurisdictions": [
+    "BE-FED"
+   ],
+   "levels": [
+    "fictif"
+   ],
+   "languages": [
+    "fr",
+    "nl",
+    "en"
+   ],
+   "documentedReferences": [],
+   "sourcesToFind": [
+    "Texte officiel fictif de démonstration"
+   ],
+   "dossier": {
+    "legalProblem": "Une personne imaginaire rencontre cette difficulté : contester une facture que l'on estime fausse.",
+    "questions": [
+     "Que prévoit la règle fictive ?",
+     "Quel est le délai de démonstration ?",
+     "Vers quel organisme imaginaire se tourner ?"
+    ],
+    "jurisdictionNote": "Territoire choisi pour l'exemple.",
+    "searchIn": [
+     "Registre fictif de démonstration"
+    ],
+    "expertise": [
+     "Aucune : exemple fictif"
+    ],
+    "uncertainties": [
+     "Tout est inventé : rien n'est à vérifier dans la réalité"
+    ]
+   }
+  },
+  {
+   "slug": "demo-bruit-voisin",
+   "title": "[FICTIF] Bruit répété d'un voisin",
+   "category": "logement",
+   "origin": "proposal",
+   "priority": 2,
+   "priorityStatus": "fictive",
+   "jurisdictions": [
+    "BE-FED"
+   ],
+   "levels": [
+    "fictif"
+   ],
+   "languages": [
+    "fr",
+    "nl",
+    "en"
+   ],
+   "documentedReferences": [],
+   "sourcesToFind": [
+    "Texte officiel fictif de démonstration"
+   ],
+   "dossier": {
+    "legalProblem": "Une personne imaginaire rencontre cette difficulté : bruit répété d'un voisin.",
+    "questions": [
+     "Que prévoit la règle fictive ?",
+     "Quel est le délai de démonstration ?",
+     "Vers quel organisme imaginaire se tourner ?"
+    ],
+    "jurisdictionNote": "Territoire choisi pour l'exemple.",
+    "searchIn": [
+     "Registre fictif de démonstration"
+    ],
+    "expertise": [
+     "Aucune : exemple fictif"
+    ],
+    "uncertainties": [
+     "Tout est inventé : rien n'est à vérifier dans la réalité"
+    ]
+   }
+  },
+  {
+   "slug": "demo-conge-refuse",
+   "title": "[FICTIF] Jours de congé refusés par l'employeur",
+   "category": "travail",
+   "origin": "proposal",
+   "priority": 2,
+   "priorityStatus": "fictive",
+   "jurisdictions": [
+    "BE-FED"
+   ],
+   "levels": [
+    "fictif"
+   ],
+   "languages": [
+    "fr",
+    "nl",
+    "en"
+   ],
+   "documentedReferences": [],
+   "sourcesToFind": [
+    "Texte officiel fictif de démonstration"
+   ],
+   "dossier": {
+    "legalProblem": "Une personne imaginaire rencontre cette difficulté : jours de congé refusés par l'employeur.",
+    "questions": [
+     "Que prévoit la règle fictive ?",
+     "Quel est le délai de démonstration ?",
+     "Vers quel organisme imaginaire se tourner ?"
+    ],
+    "jurisdictionNote": "Territoire choisi pour l'exemple.",
+    "searchIn": [
+     "Registre fictif de démonstration"
+    ],
+    "expertise": [
+     "Aucune : exemple fictif"
+    ],
+    "uncertainties": [
+     "Tout est inventé : rien n'est à vérifier dans la réalité"
+    ]
+   }
+  },
+  {
+   "slug": "demo-publique-reponse-administration",
+   "title": "[FICTIF] Une administration ne répond pas",
+   "category": "administration",
+   "origin": "proposal",
+   "priority": 3,
+   "priorityStatus": "fictive",
+   "jurisdictions": [
+    "BE-FED"
+   ],
+   "levels": [
+    "fictif"
+   ],
+   "languages": [
+    "fr",
+    "nl",
+    "en"
+   ],
+   "documentedReferences": [],
+   "sourcesToFind": [
+    "Texte officiel fictif de démonstration"
+   ],
+   "dossier": {
+    "legalProblem": "Une personne imaginaire rencontre cette difficulté : une administration ne répond pas.",
+    "questions": [
+     "Que prévoit la règle fictive ?",
+     "Quel est le délai de démonstration ?",
+     "Vers quel organisme imaginaire se tourner ?"
+    ],
+    "jurisdictionNote": "Territoire choisi pour l'exemple.",
+    "searchIn": [
+     "Registre fictif de démonstration"
+    ],
+    "expertise": [
+     "Aucune : exemple fictif"
+    ],
+    "uncertainties": [
+     "Tout est inventé : rien n'est à vérifier dans la réalité"
+    ]
+   }
+  },
+  {
+   "slug": "demo-velo-prete",
+   "title": "[FICTIF] Vélo prêté et jamais rendu",
+   "category": "consommation",
+   "origin": "proposal",
+   "priority": 3,
+   "priorityStatus": "fictive",
+   "jurisdictions": [
+    "BE-FED"
+   ],
+   "levels": [
+    "fictif"
+   ],
+   "languages": [
+    "fr",
+    "nl",
+    "en"
+   ],
+   "documentedReferences": [],
+   "sourcesToFind": [
+    "Texte officiel fictif de démonstration"
+   ],
+   "dossier": {
+    "legalProblem": "Une personne imaginaire rencontre cette difficulté : vélo prêté et jamais rendu.",
+    "questions": [
+     "Que prévoit la règle fictive ?",
+     "Quel est le délai de démonstration ?",
+     "Vers quel organisme imaginaire se tourner ?"
+    ],
+    "jurisdictionNote": "Territoire choisi pour l'exemple.",
+    "searchIn": [
+     "Registre fictif de démonstration"
+    ],
+    "expertise": [
+     "Aucune : exemple fictif"
+    ],
+    "uncertainties": [
+     "Tout est inventé : rien n'est à vérifier dans la réalité"
+    ]
+   }
+  }
+ ]
+}

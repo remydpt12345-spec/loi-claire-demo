@@ -1,0 +1,37 @@
+{
+  "name": "@loi-claire/db",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./admin": "./src/admin.ts",
+    "./schema": "./src/schema/index.ts",
+    "./rbac": "./src/seeds/rbac.ts",
+    "./testing": "./test/helpers.ts",
+    "./library": "./src/library.ts",
+    "./fixtures": "./src/fixtures/demo.ts",
+    "./fixtures/professionals": "./src/fixtures/professionals.ts",
+    "./fixtures/lawgan": "./src/fixtures/lawgan-demo.ts",
+    "./fixtures/public-demo": "./src/fixtures/public-demo.ts"
+  },
+  "scripts": {
+    "migrate": "tsx src/cli.ts migrate",
+    "seed": "tsx src/cli.ts seed",
+    "reset": "tsx src/cli.ts reset",
+    "status": "tsx src/cli.ts status",
+    "e2e:prepare": "tsx src/cli.ts e2e-prepare",
+    "demo:prepare": "tsx src/cli.ts demo-prepare",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@loi-claire/config": "workspace:*",
+    "drizzle-orm": "0.45.4",
+    "postgres": "3.4.10"
+  },
+  "devDependencies": {
+    "tsx": "4.23.15",
+    "vitest": "5.1.2"
+  }
+}

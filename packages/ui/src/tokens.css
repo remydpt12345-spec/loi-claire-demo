@@ -1,0 +1,39 @@
+/* Jetons de design (générés à la main depuis tokens.ts : le test vérifie qu'ils concordent). */
+:root {
+  --lc-ink: #101D32;
+  --lc-navy: #193653;
+  --lc-teal: #167E85;
+  --lc-teal-dark: #0F5E63;
+  --lc-teal-light: #7EDBD0;
+  --lc-teal-soft: #E4F1EF;
+  --lc-paper: #F7F7F4;
+  --lc-sand: #EEEAE1;
+  --lc-white: #FFFFFF;
+  --lc-slate: #4F5C70;
+  --lc-line: #D9DEE5;
+  --lc-line-strong: #7A8698;
+  --lc-danger: #B42318;
+  --lc-warning: #7A4F00;
+  --lc-warning-soft: #FFF4DC;
+  --lc-success: #1E6B3A;
+  --lc-radius-sm: 6px;
+  --lc-radius-md: 10px;
+  --lc-radius-lg: 16px;
+  --lc-font: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --lc-font-display: Charter, "Bitstream Charter", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Times New Roman", serif;
+  --lc-font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --lc-shadow-sm: 0 1px 2px rgba(16, 29, 50, 0.06);
+  --lc-shadow-md: 0 6px 24px -12px rgba(16, 29, 50, 0.25);
+  --lc-motion-fast: 120ms;
+  --lc-motion-base: 200ms;
+  --lc-motion-slow: 320ms;
+  --lc-motion-stagger: 35ms;
+  --lc-motion-hold: 1000ms;
+  --lc-easing: cubic-bezier(0.2, 0, 0, 1);
+  --lc-container: 76rem;
+  --lc-reading: 42rem;
+  --lc-focus: 0 0 0 3px var(--lc-white), 0 0 0 5px var(--lc-teal-dark);
+}
+@media (prefers-reduced-motion: reduce) {
+  :root { --lc-motion-fast: 0ms; --lc-motion-base: 0ms; --lc-motion-slow: 0ms; --lc-motion-stagger: 0ms; }
+}

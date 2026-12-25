@@ -1,0 +1,21 @@
+{
+  "name": "@loi-claire/ops",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": { ".": "./src/index.ts" },
+  "scripts": {
+    "exploitation": "tsx src/cli.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@loi-claire/auth": "workspace:*",
+    "@loi-claire/config": "workspace:*",
+    "@loi-claire/db": "workspace:*"
+  },
+  "devDependencies": {
+    "tsx": "4.23.15",
+    "vitest": "5.1.2"
+  }
+}

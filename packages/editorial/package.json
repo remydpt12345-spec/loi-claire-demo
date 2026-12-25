@@ -1,0 +1,32 @@
+{
+  "name": "@loi-claire/editorial",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./corpus": "./src/corpus.ts",
+    "./import-v1": "./src/import-v1.ts"
+  },
+  "scripts": {
+    "import-v1": "tsx src/cli.ts import-v1",
+    "alerts": "tsx src/cli.ts alerts",
+    "demo-preview": "tsx src/cli.ts demo-preview",
+    "public-demo": "tsx src/cli.ts public-demo",
+    "import-candidates": "tsx src/cli.ts import-candidates",
+    "import-candidate-cards": "tsx src/cli.ts import-candidate-cards",
+    "lawgan-opening": "tsx src/cli.ts lawgan-opening",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@loi-claire/auth": "workspace:*",
+    "@loi-claire/config": "workspace:*",
+    "@loi-claire/db": "workspace:*",
+    "postgres": "3.4.10"
+  },
+  "devDependencies": {
+    "tsx": "4.23.15",
+    "vitest": "5.1.2"
+  }
+}

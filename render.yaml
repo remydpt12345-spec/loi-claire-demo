@@ -1,0 +1,28 @@
+# Réglage Render, offre GRATUITE. Aucune base, aucun disque, aucun service annexe : une seule boîte, tout y est temporaire.
+# DEMO_ACCES=code : le site est en ligne chez Render mais FERMÉ. Seule la personne qui a le code peut l'essayer.
+# L'ouvrir à tous demande de mettre « public » : seulement après l'accord écrit du responsable du projet.
+previews:
+  generation: off
+services:
+  - type: web
+    name: loi-claire-demo
+    runtime: docker
+    plan: free
+    region: frankfurt
+    dockerfilePath: ./apps/demo-interactive/conteneur/Dockerfile
+    dockerContext: .
+    healthCheckPath: /sante
+    autoDeployTrigger: "off"
+    envVars:
+      - key: DEMO_ACCES
+        value: code
+      - key: DEMO_ACCES_CODE
+        generateValue: true # fabriqué par Render, visible seulement dans le compte Render
+      - key: DEMO_IP_SOURCE
+        value: x-forwarded-for:1 # à confirmer par l'essai privé (/acces/etat), avant toute ouverture
+      - key: DEMO_HOST
+        value: Render Services, Inc.
+      - key: DEMO_PUBLISHER
+        sync: false
+      - key: DEMO_CONTACT_EMAIL
+        sync: false

@@ -1,0 +1,29 @@
+{
+  "name": "loi-claire",
+  "private": true,
+  "packageManager": "pnpm@10.28.0",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "dev": "pnpm --filter @loi-claire/web dev",
+    "build": "pnpm --filter @loi-claire/web build",
+    "lint": "pnpm -r --if-present lint",
+    "typecheck": "pnpm -r --if-present typecheck",
+    "test": "pnpm -r --workspace-concurrency=1 --if-present test",
+    "test:e2e": "pnpm --filter @loi-claire/web test:e2e",
+    "db:migrate": "pnpm --filter @loi-claire/db migrate",
+    "db:seed": "pnpm --filter @loi-claire/db seed",
+    "db:reset": "pnpm --filter @loi-claire/db reset",
+    "check": "pnpm lint && pnpm typecheck && pnpm test",
+    "start": "pnpm --filter @loi-claire/web start",
+    "db:status": "pnpm --filter @loi-claire/db status",
+    "admin:bootstrap": "pnpm --filter @loi-claire/auth bootstrap-admin",
+    "purge": "pnpm --filter @loi-claire/auth purge",
+    "exploitation": "pnpm --silent --filter @loi-claire/ops exploitation"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3",
+    "@types/node": "22.20.7"
+  }
+}

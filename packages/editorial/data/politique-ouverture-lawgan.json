@@ -1,0 +1,69 @@
+{
+ "_lisez_moi": "Politique FICTIVE de démonstration : jamais approuvée, elle n'ouvre rien.",
+ "version": 1,
+ "status": "proposition",
+ "approvedBy": null,
+ "approvedOn": null,
+ "country": "BE",
+ "languages": [
+  "fr",
+  "nl",
+  "en"
+ ],
+ "minCardsTotal": null,
+ "domains": [
+  {
+   "category": "logement",
+   "minCards": null,
+   "requiredTopics": [],
+   "proposedTopics": []
+  },
+  {
+   "category": "travail",
+   "minCards": null,
+   "requiredTopics": [],
+   "proposedTopics": []
+  },
+  {
+   "category": "consommation",
+   "minCards": null,
+   "requiredTopics": [],
+   "proposedTopics": []
+  }
+ ],
+ "qualifiedProfessions": [
+  "lawyer",
+  "notary",
+  "bailiff",
+  "magistrate",
+  "jurist",
+  "in_house_jurist",
+  "academic",
+  "law_graduate"
+ ],
+ "maxHierarchyLevel": 3,
+ "maxSourceCheckAgeDays": 365,
+ "maxUnreliableShare": 0.1,
+ "maxOpenReports": null,
+ "minOrientationPerDomain": 1,
+ "manualConfirmations": [
+  {
+   "key": "no_answer_tested",
+   "label": "Un juriste a vérifié que Lawgan dit clairement « je n'ai pas de fiche fiable » et oriente vers un organisme vérifié, sur un jeu de questions hors corpus",
+   "confirmedBy": null,
+   "confirmedOn": null
+  },
+  {
+   "key": "answers_reviewed",
+   "label": "Un juriste a relu un échantillon de réponses par domaine et par langue",
+   "confirmedBy": null,
+   "confirmedOn": null
+  },
+  {
+   "key": "watch_organised",
+   "label": "Une personne nommée assure la veille législative et le traitement des signalements",
+   "confirmedBy": null,
+   "confirmedOn": null
+  }
+ ]
+}

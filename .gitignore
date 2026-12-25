@@ -1,0 +1,6 @@
+node_modules/
+.next/
+.env*
+*.tsbuildinfo
+apps/demo-interactive/migrations/
+apps/demo-interactive/conteneur/preparer.mjs
